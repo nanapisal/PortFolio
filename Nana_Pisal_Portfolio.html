@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nana Pisal | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      background: #0a192f;
+      color: white;
+      padding: 60px 20px;
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 40px;
+      text-align: left;
+    }
+
+    header img {
+      width: 170px;
+      height: 190px;
+      border-radius: 50%;
+      border: 3px solid #64ffda;
+      object-fit: cover;
+    }
+
+    .hero-text {
+      max-width: 500px;
+    }
+
+    .hero-text h1 {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    .hero-text p {
+      font-size: 18px;
+    }
+
+    .resume-button {
+      margin-top: 20px;
+      display: inline-block;
+      padding: 12px 25px;
+      background: #64ffda;
+      color: #0a192f;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .resume-button:hover {
+      background: #52e0c4;
+    }
+
+    nav {
+      background: #112240;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 15px 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover { color: #64ffda; }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      font-size: 28px;
+      color: #0a192f;
+      margin-bottom: 20px;
+      border-left: 4px solid #64ffda;
+      padding-left: 10px;
+    }
+
+    .skills ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .skills li {
+      background: #e0f7fa;
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-weight: bold;
+    }
+
+    .projects .card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+    }
+
+    .projects .card h3 {
+      color: #112240;
+      margin-bottom: 10px;
+    }
+
+    .contact p, .contact a {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background: #0a192f;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+      .hero-text h1 {
+        font-size: 30px;
+      }
+         #certifications ul {
+  list-style: none;
+  padding-left: 0;
+}
+#certifications li {
+  background: #e6f5f3;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  border-left: 4px solid #64ffda;
+  border-radius: 8px;
+  font-weight: 500;
+}
+/* .contact p{
+  gap: 10px;
+  padding: 15px 0;
+
+} */
+    }
+
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="D:\html project\Portfolio\Photos.jpg" alt="Student Photo" />
+  <div class="hero-text">
+    <h1>Nana Pisal</h1>
+    <p>Master of Computer Application Student | Web Developer | AI/ML Enthusiast</p>
+    <a href="D:\html project\Portfolio\Nana_pisal_Clg_Resume.pdf" class="resume-button" download>Download Resume</a>
+        <a href="D:\html project\Portfolio\NANA Resume.pdf" class="resume-button" download>Download Resume</a>
+
+  </div>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#certifications">Certifications</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    Hello! I'm <strong>Nana Pisal</strong>, a final-year Master of Computer Application  student with a strong passion for building intelligent and user-friendly web solutions. I enjoy exploring emerging technologies such as Artificial Intelligence, Machine Learning, Internet of Things (IoT), and Data Analytics.
+  </p>
+  <p>
+    Over the course of my academic journey, I’ve developed several real-time projects—PhishShield detection using  scikit-learn, XGBoost, TensorFlow, Keras, or PyTorch in machine learning . These experiences have helped me apply both programming logic and creativity to solve real-world problems.
+  </p>
+  <p>
+    I'm always eager to learn, collaborate on innovative ideas, and grow as a developer. I aspire to contribute to tech-driven solutions that make a meaningful impact in everyday life.
+  </p>
+</section>
+
+<section id="skills" class="skills">
+  <h2>Skills</h2>
+  <ul>
+    <li>Java</li>
+    <li>Python</li>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+    <li>JSP & JDBC</li>
+    <li>MySQL</li>
+    <li>TensorFlow</li>
+    <li>OpenCV</li>
+    <li>MatPlat</li>
+    <li>Power BI</li>
+    <li>Tableau</li>
+    <li>AWS Cloud</li>
+  </ul>
+</section>
+
+<section id="projects" class="projects">
+  <h2>Projects</h2>
+
+  <div class="card">
+    <h3>PhishShield - Anti-Phishing Detection</h3>
+    <p>PhishShield is a machine learning-based anti-phishing detection system designed to identify and prevent phishing attacks in real-time. The system analyzes URLs or email features to classify whether a website is legitimate or malicious, helping protect users from cyber threats like data theft, credential stealing, and fake websites.</p>
+  </div>
+
+  <div class="card">
+    <h3>The ReadBuddy System </h3>
+    <p>The ReadBuddy System is a dynamic and interactive online book store web application developed using HTML, CSS, and JavaScript for the frontend and PHP with MySQL for the backend. The platform allows users to browse, search, and purchase books online, offering a seamless and user-friendly experience for both customers and administrators..</p>
+  </div>
+
+  <div class="card">
+    <h3>Employe Management System</h3>
+    <p>The Employee Management System is a web-based application developed using ASP.NET and SQL Server that helps organizations efficiently manage employee data and operations. This project was created as part of my academic learning to explore full-stack development using the .NET framework.</p>
+  </div>
+
+</section>
+<section id="certifications">
+  <h2>Certifications</h2>
+
+  <div style="border: 1px solid #ccc; padding: 20px; border-radius: 12px; max-width: 900px; font-family: Arial, sans-serif;">
+  <h2 style="color: #333;">Big Data Certification</h2>
+  <p><strong>Issuing Organization:</strong> NPTEL – National Programme on Technology Enhanced Learning</p>
+  <p><strong>Completed:</strong> October 2023</p>
+  <p><strong>Description:</strong><br>
+    Successfully completed an NPTEL-certified course on Big Data, covering essential concepts such as distributed computing, Hadoop architecture, HDFS, MapReduce, and data processing using Apache Spark. Gained hands-on experience in handling large-scale datasets and scalable data solutions.
+  </p>
+  <a href="D:\html project\Portfolio\Big Data certificate.pdf" target="_blank" style="text-decoration: none;">
+    <button style="background-color: #0a192f; color: white; padding: 10px 20px; border: none; border-radius: 6px; cursor: pointer;">
+      View Certificate
+    </button>
+  </a>
+</div><br>
+
+<div style="border: 1px solid #ccc; padding: 20px; border-radius: 12px; max-width: 900px; font-family: Arial, sans-serif;">
+  <h2 style="color: #333;">AI Certification</h2>
+  <p><strong>Issuing Organization:</strong> Department of BBA(CA), RUSA & AI Solutions Pvt. Ltd., Pune</p>
+  <p><strong>Completed:</strong> October 2023</p>
+  <p><strong>Description:</strong><br>
+    Participated in a 5-day workshop on Machine Learning using Python. Covered supervised and unsupervised learning, model training and evaluation, data preprocessing, and algorithm implementation using libraries like scikit-learn and Numpy, pandas. Gained practical insights into real-world ML applications.
+  </p>
+  <a href="D:\html project\Portfolio\AI certification.jpg" target="_blank" style="text-decoration: none;">
+    <button style="background-color: #0a192f; color: white; padding: 10px 20px; border: none; border-radius: 6px; cursor: pointer;">
+      View Certificate
+    </button>
+  </a>
+</div><br>
+
+<div style="border: 1px solid #ccc; padding: 20px; border-radius: 12px; max-width: 900px; font-family: Arial, sans-serif;">
+  <h2 style="color: #333;">Data Scinece</h2>
+  <p><strong>Issuing Organization:</strong> Infosys Springboard</p>
+  <p><strong>Completed:</strong> Dec 2024</p>
+  <p><strong>Description:</strong><br>
+I have successfully completed the Data Science Certification Course offered by Infosys Springboard, which provided a comprehensive foundation in the key concepts, tools, and techniques used in the field of Data Science. This course included a blend of theoretical knowledge and hands-on practice with real-world data analysis.  </p>
+  <a href="D:\html project\Portfolio\data science certificate.pdf" target="_blank" style="text-decoration: none;">
+    <button style="background-color: #0a192f; color: white; padding: 10px 20px; border: none; border-radius: 6px; cursor: pointer;">
+      View Certificate
+    </button>
+  </a>
+</div><br>
+
+
+<div style="border: 1px solid #ccc; padding: 20px; border-radius: 12px; max-width: 900px; font-family: Arial, sans-serif;">
+  <h2 style="color: #333;">Software Engineering Fundamentals - Software Development and Testing Certification</h2>
+  <p><strong>Issuing Organization:</strong> Infosys Springboard</p>
+  <p><strong>Completed:</strong>  November 2024</p>
+  <p><strong>Description:</strong><br>
+        Completed a comprehensive course covering core software engineering principles, including software development life cycle (SDLC), agile methodologies, software design, debugging, testing strategies, and quality assurance practices. Acquired foundational knowledge crucial for building robust and maintainable software.
+
+  </p>
+  <a href="D:\html project\Portfolio\certificate infosys.pdf" target="_blank" style="text-decoration: none;">
+    <button style="background-color: #0a192f; color: white; padding: 10px 20px; border: none; border-radius: 6px; cursor: pointer;">
+      View Certificate
+    </button>
+  </a>
+</div><br>
+
+<div style="border: 1px solid #ccc; padding: 20px; border-radius: 12px; max-width: 900px; font-family: Arial, sans-serif;">
+  <h2 style="color: #333;">Introduction to NoSQL databases Certification</h2>
+  <p><strong>Issuing Organization:</strong> Infosys Springboard</p>
+  <p><strong>Completed:</strong>  December 2024</p>
+  <p><strong>Description:</strong><br>
+I completed the Introduction to NoSQL Databases certification course, which introduced me to the world of non-relational databases. In this course, I learned about various types of NoSQL databases such as Document-based (MongoDB), Key-Value Stores (Redis), Column Stores (Cassandra), and Graph Databases (Neo4j).
+  </p>
+  <a href="D:\html project\Portfolio\NO_SQL_Certificate.pdf" target="_blank" style="text-decoration: none;">
+    <button style="background-color: #0a192f; color: white; padding: 10px 20px; border: none; border-radius: 6px; cursor: pointer;">
+      View Certificate
+    </button>
+  </a>
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact Me</h2>
+  <p>Email: <a href="mailto:nanapisal1@gmail.com">nanapisal1@gmail.com</a> &nbsp;&nbsp;
+     LinkedIn: <a href="https://linkedin.com/in/nanapisal" target="_blank">linkedin.com/in/nanapisal</a>&nbsp;&nbsp;
+     GitHub: <a href="https://github.com/nanapisal" target="_blank">github.com/nanapisal</a>&nbsp;&nbsp;
+     Phone: <a href="8625979662" target="_blank">8625979662</a></p>
+</section>
+
+
+<footer>
+  &copy; 2025 Nana Pisal | All Rights Reserved
+</footer>
+
+</body>
+</html>
